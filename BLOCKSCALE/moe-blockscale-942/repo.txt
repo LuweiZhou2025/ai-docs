@@ -1,0 +1,7 @@
+repo:   https://github.com/tingqli/pyhip
+branch: luwei/942-fp8-blockwise-moe-merge-bm128-bm256
+path:   docs/design_moe_a8w8_blockscale_gfx942.md + design_moe_a8w8_blockscale_gfx942/, docs/moe_a8w8_blockscale_gfx942.md,
+        docs/moe_gateup_a8w8_blockscale_gfx942.md, docs/moe_a8w8_blockscale_gfx942_mimo_e2e.md, docs/moe_pipeline/,
+        docs/record/moe_small_m_gfx942.md, docs/experiment/moe_small_m_gfx942/ (only the .md files)
+commit: e083d11e2a2eef399c559f35ec2199eabdbecabb
+note:   the experiment data (json/log), tools/ and variants/ under docs/experiment/moe_small_m_gfx942/ stay in the repo

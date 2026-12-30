@@ -1,0 +1,18 @@
+repo:   https://github.com/tingqli/pyhip
+branch: luwei/950_a8w4_gemm
+path:   tests/flydsl/fp8_gemm_950/mxfp8_4w_optimization_status_2026-08-30.md
+commit: 63d597ef4182b1b9d38a65a35577514b22793340
+files:  mxfp8_4w_optimization_status_2026-08-30.md
+
+repo:   https://github.com/tingqli/pyhip
+branch: luwei/950_a8w4_moe_g1u1
+path:   tests/flydsl/fp8_gemm_950/
+commit: aaa3c4cbbae44bd3f0eb538d40c869501ac9c78e
+files:  moe_mxfp8_mxfp4_gateup_4w.md, RESULTS_A8W_GEMM_4096x4096x16384.md,
+        agent_workspace/moe_full_se_att_20260911/REPORT.md, agent_workspace/moe_hbm_roofline_20260910/full_matrix/REPORT.md
+
+repo:   https://github.com/tingqli/pyhip
+branch: luwei/950_gemm_a8w4_auto_tune
+path:   docs/gemm_950_optimization.md, src/pyhip/ops/gemm/README.md
+commit: ec37fecd83b76922eb13ce838991d822bd93a774
+files:  gemm_950_optimization.md, ops_gemm/README.md

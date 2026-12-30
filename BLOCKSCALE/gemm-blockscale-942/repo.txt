@@ -1,0 +1,4 @@
+repo:   https://github.com/tingqli/pyhip
+branch: luwei/942-fp8-blockwise
+path:   docs/gfx942_gemm_blockwise, tests/contrib/gemm/results/gfx942_blockscale_v25/optimization_history.md
+commit: 18032959725d53f703b7c1b1b5404e0fbb8f3db3

@@ -1,0 +1,12 @@
+repo:   https://github.com/LuweiZhou2025/aiter
+branch: luwei/qwen38-gdn-prefill-opt
+path:   docs/gdn_prefill_*_gfx942.md, docs/images/gdn_prefill_kernels_*.png, csrc/gdn_k5/README.md
+commit: fcbb520d8a67b0efec31d32ca6b0e2379f2e767f
+files:  gdn_prefill_*_gfx942.md, images/, gdn_k5/README.md
+
+repo:   https://github.com/tingqli/pyhip
+branch: main
+path:   docs/gdn_op_doc
+commit: 42e704322b514dc6830cfb54b6e33b4b1f20b3f6
+files:  gdn_overview.md, chunk_kkt_solve_kernel.md, gdn_kkt_solve_one_vs_two.md, gdn_matrix_inversion.md,
+        gdn_cp_zigzag.md, gdn_triton_kernel.md, gdn_triton.txt, gdn_decode_ref.py, verify_kkt_one_vs_two.py

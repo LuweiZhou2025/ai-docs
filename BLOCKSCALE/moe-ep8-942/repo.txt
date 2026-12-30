@@ -1,0 +1,4 @@
+repo:   https://github.com/tingqli/pyhip
+branch: luwei/942-fp8-megamoe
+path:   docs/moe_942_ep8
+commit: 12ab3ab278c2aa8e78868b7044775a2e129e3f29
